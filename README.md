@@ -6,7 +6,6 @@
 
 A professional, modular Computer Vision toolkit that applies real-time 
 image processing filters via an interactive web interface.
-Built as part of the SkillArbitage Computer Vision in Action exercise.
 
 ---
 
